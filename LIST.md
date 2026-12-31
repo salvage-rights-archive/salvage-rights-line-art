@@ -1689,6 +1689,7 @@
 | Soldier SLDR-1 | Unit design: wolfcannon. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-bay-soldier-sldr-1.png), [small](thumb/solaris7-bay-soldier-sldr-1.webp) |
 | Soviet SVT-01 | Unit design: AlexKrycek. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-16373.png), [small](thumb/solaris7-16373.webp) |
 | Soviet SVT-3P | The unit's designer is unknown. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-file-soviet4505.png), [small](thumb/solaris7-file-soviet4505.webp) |
+| Space Ball One | Unit design: Konehead677. Drawn by the Salvage Rights Archive Team from its own model, after the idea of the endless ship in the film Spaceballs, not its model. | [Full](full/solaris7-ship-1166.png), [small](thumb/solaris7-ship-1166.webp) |
 | Spacer | Unit design: cavalcanti. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-suit-forum-spacer.png), [small](thumb/solaris7-suit-forum-spacer.webp) |
 | Spada Mk-1 | Unit design: Undertaker. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-vehicle-489.png), [small](thumb/solaris7-vehicle-489.webp) |
 | Sparkman SKM-2S | Unit design: mik. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-15101.png), [small](thumb/solaris7-15101.webp) |
