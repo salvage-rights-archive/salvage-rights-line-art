@@ -159,6 +159,7 @@
 | Bear | Unit design: Dave Wright. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/dragonshobbies-bear.png), [small](thumb/dragonshobbies-bear.webp) |
 | Beetle BTL-1A | Unit design: FALCON. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/bcg3025-beetle-btl-1a.png), [small](thumb/bcg3025-beetle-btl-1a.webp) |
 | Beetle BTL-4E | Unit design: Wallace-Stone. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-8753.png), [small](thumb/solaris7-8753.webp) |
+| Behemoth CV | Unit design: serack. Drawn by the Salvage Rights Archive Team from its own model, after the hull shape of the official Behemoth class, with the weapons and bays of this version. | [Full](full/solaris7-ship-1376.png), [small](thumb/solaris7-ship-1376.webp) |
 | Behemoth II Assault Tank | Unit design: Anthony. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-vehicle-186.png), [small](thumb/solaris7-vehicle-186.webp) |
 | Bel Air BA-S7 | Unit design: LogicBomb. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-10039.png), [small](thumb/solaris7-10039.webp) |
 | Beli BE-531 | Unit design: E. N. J. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/fw-be-531.png), [small](thumb/fw-be-531.webp) |
