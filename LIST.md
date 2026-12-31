@@ -358,6 +358,7 @@
 | concatenation Mech carrier | Unit design: Ajac. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-ship-36.png), [small](thumb/solaris7-ship-36.webp) |
 | Condor CDR-7 Alpha | Unit design: Hajime. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/bcg3025-condor-cdr-7-alpha.png), [small](thumb/bcg3025-condor-cdr-7-alpha.webp) |
 | Confab CON-25C | Unit design: Knightmare. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-13278.png), [small](thumb/solaris7-13278.webp) |
+| Confederate SKDS | Unit design: User K.K. Drawn by the Salvage Rights Archive Team from its own model, after the hull shape of the official Confederate class, with the weapons of this version. | [Full](full/solaris7-ship-526.png), [small](thumb/solaris7-ship-526.webp) |
 | Conqueror CC1B | Unit design: H. B. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/fw-cc1b.png), [small](thumb/fw-cc1b.webp) |
 | Conqueror Q-5 | Unit design: H. B. Drawn by the Salvage Rights Archive Team from its own model, after the drawing in Future Wars 18, page 33, signed SB. | [Full](full/fw-q-5.png), [small](thumb/fw-q-5.webp) |
 | Conquest CNQST-A105 | Unit design: Kronos_Riker. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-fighter-551.png), [small](thumb/solaris7-fighter-551.webp) |
@@ -1099,6 +1100,7 @@
 | Makak MKD-1A | Unit design: Toodles. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-8294.png), [small](thumb/solaris7-8294.webp) |
 | Malakim MAL-2-AL | Unit design: Santander. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-6210.png), [small](thumb/solaris7-6210.webp) |
 | Malefic XK-6 | Unit design: StarColonel. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-8177.png), [small](thumb/solaris7-8177.webp) |
+| Mammoth SCTV | Unit design: .Dragon. Drawn by the Salvage Rights Archive Team from its own model, after the hull shape of the official Mammoth class, with the bays and armor of this version. | [Full](full/solaris7-bay-nb-mammoth-sctv.png), [small](thumb/solaris7-bay-nb-mammoth-sctv.webp) |
 | Mamut MUT-IIC | Unit design: jadedtoxicpixie. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-12553.png), [small](thumb/solaris7-12553.webp) |
 | Manchester MAN-CH3S | Unit design: Nuts and Bolts catalog. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-bay-nb-manchester-man-ch3s.png), [small](thumb/solaris7-bay-nb-manchester-man-ch3s.webp) |
 | Mandrake Class Light Cruiser | Unit design: Kit. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-ship-873.png), [small](thumb/solaris7-ship-873.webp) |
@@ -1336,6 +1338,7 @@
 | Outlaw LAW-5D | Unit design: Gauntlet. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-6706.png), [small](thumb/solaris7-6706.webp) |
 | Outpost Arcturus-1 | Unit design: Nova Captain Daniel. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-ship-1114.png), [small](thumb/solaris7-ship-1114.webp) |
 | Outrider Hover Scout | Unit design: Grey's Shadow. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/sarna-outrider.png), [small](thumb/sarna-outrider.webp) |
+| Overlord C-2 SKDS | Unit design: User K.K. Drawn by the Salvage Rights Archive Team from its own model, after the hull shape of the official Overlord-C, with the weapons and armor of this version. | [Full](full/solaris7-ship-530.png), [small](thumb/solaris7-ship-530.webp) |
 | Ozark | Unit design: Ernie Feliciano. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/dragonshobbies-ozark.png), [small](thumb/dragonshobbies-ozark.webp) |
 | P-class SAR Powered Armor Upgraded | Unit design: Doc. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-suit-35.png), [small](thumb/solaris7-suit-35.webp) |
 | Pachyderm (JumpShip) | The unit's designer is unknown. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/gaussbear-pachyderm.png), [small](thumb/gaussbear-pachyderm.webp) |
