@@ -1010,6 +1010,7 @@
 | Laycust LAC-3Y | Unit design: MT.fuji. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/bcg3025-laycust-lac-3y.png), [small](thumb/bcg3025-laycust-lac-3y.webp) |
 | Legion BM-MG-105 | Unit design: Planaria. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/bcg3025-legion-bm-mg-105.png), [small](thumb/bcg3025-legion-bm-mg-105.webp) |
 | Legionnaire LGN-mk1a | The unit's designer is unknown. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-file-legionnaire4330.png), [small](thumb/solaris7-file-legionnaire4330.webp) |
+| Leopard SKDS Assault | Unit design: User K.K. Drawn by the Salvage Rights Archive Team from its own model, after the hull shape of the official Leopard class, with the weapons of this version. | [Full](full/solaris7-ship-533.png), [small](thumb/solaris7-ship-533.webp) |
 | Leshy LHY-1X | Unit design: Маленький Скорпион (Little Scorpion). The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/btbooks-lhy-1x.png), [small](thumb/btbooks-lhy-1x.webp) |
 | Leshy LHY-2X | Unit design: Маленький Скорпион (Little Scorpion). The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/btbooks-lhy-2x.png), [small](thumb/btbooks-lhy-2x.webp) |
 | Leveler LVL-2R | Unit design: D.M. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/rgm-lvl-2r.png), [small](thumb/rgm-lvl-2r.webp) |
@@ -1303,6 +1304,7 @@
 | Onager ONG-1B | Idea and original design: Akula, on the Onager ONG-1B's page in the DropShipCommand Tech Readout. The team built its own 3D model of it in a new pose, and the tool turned a view of that model into ink. | [Full](full/onager.png), [small](thumb/onager.webp) |
 | One Way Ticket OWT-01 | Unit design: Strange_novice. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/btbooks-owt-01.png), [small](thumb/btbooks-owt-01.webp) |
 | Oni Girl | Unit design: Strange_novice. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/btbooks-oni-girl.png), [small](thumb/btbooks-oni-girl.webp) |
+| Onigumi (Assault DropShip) | Unit design: ketsuen_ryu. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/dragons-teeth-onigumi.png), [small](thumb/dragons-teeth-onigumi.webp) |
 | Ontos OTS-3G | Unit design: hsatou. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/bcg3025-ontos-ots-3g.png), [small](thumb/bcg3025-ontos-ots-3g.webp) |
 | Orc ORC-4K | Unit design: Samak. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-bay-nb-orc-orc-4k.png), [small](thumb/solaris7-bay-nb-orc-orc-4k.webp) |
 | Orlowski RLW-SK1 | Unit design: Chris Orlowski. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/dragonshobbies-orlowski-rlw-sk1.png), [small](thumb/dragonshobbies-orlowski-rlw-sk1.webp) |
@@ -1403,6 +1405,7 @@
 | Poseidon Hardsuit | Unit design: Doc. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-suit-14.png), [small](thumb/solaris7-suit-14.webp) |
 | Powder Room PDM-7B | Unit design: FALCON. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/bcg3025-powder-room-pdm-7b.png), [small](thumb/bcg3025-powder-room-pdm-7b.webp) |
 | Power Arm PAM-8C | Unit design: FALCON. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/bcg3025-power-arm-pam-8c.png), [small](thumb/bcg3025-power-arm-pam-8c.webp) |
+| Predator (Pursuit DropShip) | Unit design: ketsuen_ryu. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/dragons-teeth-predator.png), [small](thumb/dragons-teeth-predator.webp) |
 | Predator assault | Unit design: Ajac. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-ship-21.png), [small](thumb/solaris7-ship-21.webp) |
 | Predator Stalker Battle Armor | Unit design: Doc. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-suit-94.png), [small](thumb/solaris7-suit-94.webp) |
 | Preta PRA-1SW | Idea and original design: Brian/Perrin42, on the Preta PRA-1SW's page in the DropShipCommand Tech Readout. The team built its own 3D model of it in a new pose, and the tool turned a view of that model into ink. | [Full](full/preta.png), [small](thumb/preta.webp) |
