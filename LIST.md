@@ -1910,6 +1910,7 @@
 | TripWire TPW-1R | Unit design: P. J. D. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/fw-tpw-1r.png), [small](thumb/fw-tpw-1r.webp) |
 | Tristan TRA-4S | Unit design: MT.fuji. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/bcg3025-tristan-tra-4s.png), [small](thumb/bcg3025-tristan-tra-4s.webp) |
 | TriStar BM-HA-107 | Unit design: Planaria. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/bcg3025-tristar-bm-ha-107.png), [small](thumb/bcg3025-tristar-bm-ha-107.webp) |
+| Triumph C SKDS | Unit design: User K.K. Drawn by the Salvage Rights Archive Team from its own model, after the hull shape of the official Triumph class, with the weapons and armor of this version. | [Full](full/solaris7-ship-529.png), [small](thumb/solaris7-ship-529.webp) |
 | Trojan Class | Unit design: Kit. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-ship-885.png), [small](thumb/solaris7-ship-885.webp) |
 | Trojan TJ-3B | The unit's designer is unknown. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/fw-tj-3b.png), [small](thumb/fw-tj-3b.webp) |
 | Trojan TRJ-5N | Unit design: Wallace-Stone. The look is the Salvage Rights Archive Team's own idea of it, not the designer's. | [Full](full/solaris7-8761.png), [small](thumb/solaris7-8761.webp) |
